@@ -88,4 +88,4 @@ Supermarket_analysis/
 ## Creator
 
 - **Creator:** **Gopi** — *GOPI ANALYTICS – Smart Supermarket Business Intelligence*
-- **License:** MIT License ([LICENSE](LICENSE))
+
